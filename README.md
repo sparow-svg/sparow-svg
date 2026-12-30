@@ -11,5 +11,6 @@ I make and maintain AI tools, plus open-source resources for people doing seriou
 
 ## Open source
 
+- [promptingstudioai-skills](https://github.com/sparow-svg/promptingstudioai-skills) — MIT-licensed Agent Skills (`npx skills add sparow-svg/promptingstudioai-skills`) and Multimodal Prompt Playbook across 30 AI models, built for [StudioAI](https://promptingstudioai.com).
 - [website-design-statistics](https://github.com/sparow-svg/website-design-statistics) — typography and UI patterns measured on 196 SaaS and AI homepages ([Hugging Face](https://huggingface.co/datasets/Sparrowbird/website-design-statistics-2026), [Kaggle](https://www.kaggle.com/datasets/sparrowsvg/website-design-statistics-2026)).
 - Curated lists: [awesome-vibe-coding](https://github.com/sparow-svg/awesome-vibe-coding) · [awesome-ai-tools](https://github.com/sparow-svg/awesome-ai-tools) · [awesome-artificial-intelligence](https://github.com/sparow-svg/awesome-artificial-intelligence) · [Awesome-Prompt-Engineering](https://github.com/sparow-svg/Awesome-Prompt-Engineering) · [awesome-chatgpt-prompts](https://github.com/sparow-svg/awesome-chatgpt-prompts) · [awesome-cursorrules](https://github.com/sparow-svg/awesome-cursorrules)
